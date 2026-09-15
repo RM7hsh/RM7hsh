@@ -2,7 +2,7 @@
 
 **Linux / Network / System Administration | Infrastructure Automation | Russian OS Ecosystem**
 
-I am a 3rd-year student at Kaluga College of Electronic Devices, focused on Linux infrastructure, network and system administration, domain services, monitoring, virtualization, automation and migration from Windows-based infrastructure to Linux-based solutions.
+I am a 4rd-year student at Kaluga College of Electronic Devices, focused on Linux infrastructure, network and system administration, domain services, monitoring, virtualization, automation and migration from Windows-based infrastructure to Linux-based solutions.
 
 My strongest area is building complete infrastructure labs: routing, domains, DNS/DHCP, file services, monitoring, VPN, virtualization, containers, backups and automation.
 
