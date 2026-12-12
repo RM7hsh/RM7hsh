@@ -31,9 +31,20 @@ Building production-grade Linux infrastructure, high-availability Kubernetes & c
 
 ---
 
-## Production & SRE Highlights
+## Work Highlights
 
-- **Highload Observability & Swarm/K8s Operations:** Integrated multi-node microservices (40+ services, Kafka, Redis, ProxySQL, TCP/WebSocket telemetry receivers) into centralized VictoriaMetrics, VictoriaLogs, Vector (VRL), and Grafana stacks; tuned `cAdvisor` memory limits (`128m`) to eliminate OOM risks and built node/process exporter monitoring for non-containerized media/video hosts.
-- **Monitoring Migration & Storage Tuning:** Engineered safe Zabbix 6.4 -> 7.0 LTS migration testing with PostgreSQL 17 / TimescaleDB to resolve 1.45 TB database degradation and proxy compatibility.
-- **Disaster Recovery & Data Reliability:** Implemented Bareos + PostgreSQL continuous WAL archiving and Point-in-Time Recovery (PITR) workflows, plus Kubernetes Velero backups to Ceph S3.
-- **SRE Automation & AIOps Tooling:** Built Python MCP servers and automated alert-triage workflows integrating Zabbix, NetBox IPAM, VictoriaMetrics, and VictoriaLogs APIs, alongside Go operational CLIs.
+- **CI/CD:** moved builds from Drone CI to Gitea Actions with local runners, shared pipeline templates and a package/image cache (NORA).
+- **Monitoring & logs:** VictoriaMetrics, Grafana, Vector, VictoriaLogs and Zabbix; alerts, exporters, onboarding new servers with Ansible.
+- **Delivery:** moved a service from Ansible-based deployment to Docker Swarm.
+- **AI in infrastructure:** Python agent for alert triage and a read-only MCP server for monitoring data.
+
+---
+
+## Соревнования
+
+Финалы, в которые я прошёл: «Профессионалы» 2026 (1 место на региональном чемпионате, 4 место на итоговом этапе), «Технокактус» 2026 Alt/Linux Skills (1 место), «СтудИТ» 2026 (3 место), «ИТ-Планета» 2026 Astra Linux (4 место), DevOps Sprint от МТС (5 место), Open OS Challenge 2025 (9 место) и другие.
+Подробности по каждому конкурсу: [**rm-competitions**](https://github.com/RM7hsh/rm-competitions). Решение по РЕД ОС на Ansible: [redos-itplanet-ansible-lab](https://github.com/RM7hsh/redos-itplanet-ansible-lab).
+
+---
+
+Telegram: [@IRajabali](https://t.me/IRajabali) · Site: [rm2007.web.app](https://rm2007.web.app)
