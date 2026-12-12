@@ -1,95 +1,39 @@
 # Rajabali Rahimov
 
-**Linux / Network / System Administration | Infrastructure Automation | Russian OS Ecosystem**
+**DevOps / SRE & Linux Infrastructure Engineer**
 
-I am a 4rd-year student at Kaluga College of Electronic Devices, focused on Linux infrastructure, network and system administration, domain services, monitoring, virtualization, automation and migration from Windows-based infrastructure to Linux-based solutions.
-
-My strongest area is building complete infrastructure labs: routing, domains, DNS/DHCP, file services, monitoring, VPN, virtualization, containers, backups and automation.
+Building production-grade Linux infrastructure, high-availability Kubernetes & container platforms, full-stack observability pipelines, and end-to-end IaC/GitOps automation.
 
 ---
 
-## Core Skills
+## Core Engineering Stack
 
-### Linux and Russian operating systems
-- Astra Linux, RED OS, ALT Linux, Simply Linux
-- Linux CLI, systemd, users/groups, permissions, services, logs, packages
-- Server deployment, troubleshooting and infrastructure maintenance
-
-### Domains and identity services
-- Samba AD / Samba-DC, FreeIPA, ALD / ALD Pro, ALT Domain
-- LDAP, Kerberos, DNS, DHCP, GPO, SYSVOL, FSMO
-- Windows AD to Linux/Samba migration scenarios
-
-### Networking
-- VLAN, trunk/access ports, Native VLAN, management VLAN
-- NAT, VPN, GRE, ACL, DHCP Relay
-- BGP, OSPF, IS-IS, STP/RSTP 802.1w
-- Cisco, Eltex, SNR, EcoRouter, OpenWrt
-
-### Monitoring and automation
-- Prometheus, Grafana, Zabbix 7+, SNMP, exporters
-- Ansible, Terraform, Bash, cloud-init
-- Idempotent playbooks, dynamic inventories, automated deployment flows
-
-### Virtualization and containers
-- Proxmox, ALT Virtualization, VMware ESXi, VirtualBox
-- Docker, Docker Swarm, Docker Registry, iSula
-- Multi-stage builds, HAProxy, service publishing and rollback logic
-
-### Security and access control
-- Ideco NGFW, ViPNet xFirewall, OpenVPN, SSL VPN, Ideco Client
-- RADIUS, OpenSSL CA, TLS certificates, firewall rules
-- Role-based access restrictions for VPN and internal resources
+- **Infrastructure as Code & Virtualization:** OpenTofu / Terraform, Ansible, Packer, Proxmox VE, QEMU/KVM (), SaltStack
+- **Kubernetes & Cloud-Native:** Kubernetes ( HA), Cilium (eBPF, Gateway API, L2 LB, Hubble, Tetragon), ArgoCD (App-of-Apps), Rook-Ceph (RBD, CephFS, S3 RGW), CloudNativePG, Valkey, Kyverno, Trivy Operator, cert-manager, External Secrets, Velero DR
+- **Edge, PKI & Identity:** HAProxy, Keepalived (VRRP), CoreDNS + etcd, OpenBao (PKI Root/Intermediate CA), Keycloak (OIDC/OAuth2 SSO), NORA OCI pull-through cache
+- **Observability & Telemetry:** VictoriaMetrics, VictoriaLogs, , , Alertmanager, Vector (VRL), Grafana (Dashboards-as-Code), Grafana Tempo, OpenTelemetry, , , , Zabbix 6.4 / 7.0 LTS
+- **Automation & Backend:** Go (, Prometheus client, OpenTelemetry, Cobra/CLI), Python (REST APIs, MCP servers, AIOps triage), Bash, GitHub/Gitea Actions CI/CD
+- **Databases, Messaging & OS:** PostgreSQL (WAL archiving, PITR, TimescaleDB, CNPG), MySQL 8 / NDB Cluster, ClickHouse, Redis / Valkey, Apache Kafka, RabbitMQ; Ubuntu/Debian, RHEL/Rocky/RED OS, Astra Linux, ALT Linux
 
 ---
 
-## Featured Projects
+## Flagship Platform: RM Cloud Platform ( Architecture)
 
-### [ansible-linux-monitoring-platform](https://github.com/RM7hsh/ansible-linux-monitoring-platform)
-Production-style Ansible project for deploying a Linux monitoring platform based on Prometheus, Grafana, Alertmanager, Blackbox Exporter and Node Exporter. The project demonstrates role-based Ansible structure, inventory-driven configuration, dynamic Prometheus target generation from inventory, Grafana provisioning, Docker Compose validation and GitHub Actions CI. The commit history shows a realistic workflow: initial implementation, CI/lint issues, fixes and a final green pipeline.
+100% open-source, license-free private cloud built from bare hypervisor to GitOps observability and chaos testing:
 
-### [infrastructure-automation-blueprint](https://github.com/RM7hsh/infrastructure-automation-blueprint)
-Infrastructure automation blueprint using Terraform, Ansible, Docker Compose and GitHub Actions CI/CD. The project demonstrates Infrastructure as Code, automated checks, Docker Compose validation and a real CI troubleshooting workflow: initial pipeline failures, log analysis, Terraform formatting fixes, Ansible lint cleanup and successful CI completion.
-
-### [linux-hardening-audit-toolkit](https://github.com/RM7hsh/linux-hardening-audit-toolkit)
-Python CLI toolkit for Linux server baseline security auditing: SSH hardening, firewall tooling, users, sudo, UID 0 checks, systemd/services, open ports, updates, disk visibility and JSON/Markdown reports. The project includes pytest, ruff, GitHub Actions CI and a clean Git workflow with feature branches, merge commits and release tags.
-
-### [ansible-monitoring-automation](https://github.com/RM7hsh/ansible-monitoring-automation)
-Ansible automation for Prometheus, Grafana, Linux node_exporter and Windows exporter. The project focuses on adding Linux/Windows hosts to monitoring, updating scrape targets, configuring firewall rules and automating monitoring stack deployment.
-
-### [redos-itplanet-ansible-lab](https://github.com/RM7hsh/redos-itplanet-ansible-lab)
-Ansible-based RED OS lab for competition-style infrastructure tasks: Samba AD DC, domain users, DHCP, SSH hardening, Samba file server, iRedMail/SOGo, Squid, Nextcloud and firewalld.
-
-### [terraform-ansible-docker-lab](https://github.com/RM7hsh/terraform-ansible-docker-lab)
-Terraform + Ansible lab for Proxmox and Docker infrastructure. Terraform creates virtual machines, while Ansible installs Docker, deploys Compose stacks, runs a local Docker Registry and manages runtime hosts.
-
-### [linux-server-baseline-check](https://github.com/RM7hsh/linux-server-baseline-check)
-Bash utility for basic Linux server health checks: hostname, IP address, default gateway, root filesystem usage, SSH status and QEMU Guest Agent status.
+| Repository | Layer | Scope |
+|---|---|---|
+| [**rm-cloud-platform**](https://github.com/RM7hsh/rm-cloud-platform) | Umbrella Portal | Full architecture, network/VIP matrix, verification guide, Alertmanager runbooks |
+| [**rm-infra-bootstrap**](https://github.com/RM7hsh/rm-infra-bootstrap) | Layer 0–1 (IaaS & Core) | Packer golden image, OpenTofu Proxmox modules, Ansible roles (, , , , , ,  K8s) |
+| [**rm-k8s-platform**](https://github.com/RM7hsh/rm-k8s-platform) | Layer 2 (GitOps Platform) | ArgoCD App-of-Apps, Cilium eBPF + Gateway API + Tetragon, Rook-Ceph + CSI, CNPG HA, Keycloak OIDC, Kyverno, Trivy, Velero S3 DR, Tempo/OTel |
+| [**rm-telemetry-service**](https://github.com/RM7hsh/rm-telemetry-service) | Layer 3 (Workload) | Go REST microservice (CNPG PostgreSQL + Valkey + OpenTelemetry + Prometheus  + JSON logs), Helm chart & CI/CD |
+| [**rm-sre-toolkit**](https://github.com/RM7hsh/rm-sre-toolkit) | Layer 4 (SRE & Chaos) | Go CLI , Grafana 24-grid Dashboards-as-Code,  load testing & PodChaos failure injection |
 
 ---
 
-## Competition Background
+## Production & SRE Highlights
 
-- 1st place — ALT Skills / Linux Skills 2026
-- 1st place — Regional stage of the Professional Skills Championship, Network and System Administration
-- 4th place — Interregional stage of the Professional Skills Championship, Network and System Administration
-- IT-Planet / Braim finalist and semifinal winner in infrastructure-related tracks
-- Open OS Challenge finalist
-
----
-
-## What I am improving now
-
-- More production-like Ansible roles
-- Cleaner GitHub project documentation
-- Secure secret handling with Ansible Vault
-- Infrastructure diagrams and screenshots
-- CI/CD examples for infrastructure repositories
-
----
-
-## Contacts
-
-- Telegram: [@IRajabali](https://t.me/IRajabali)
-- Email: radzabali2007@gmail.com
-- GitHub: [RM7hsh](https://github.com/RM7hsh)
+- **Highload Observability & Swarm/K8s Operations:** Integrated multi-node microservices (40+ services, Kafka, Redis, ProxySQL, TCP/WebSocket telemetry receivers) into centralized VictoriaMetrics, VictoriaLogs, Vector (VRL), and Grafana stacks; tuned  memory limits () to eliminate OOM risks and built node/process exporter monitoring for non-containerized media/video hosts.
+- **Monitoring Migration & Storage Tuning:** Engineered safe Zabbix 6.4 -> 7.0 LTS migration testing with PostgreSQL 17 / TimescaleDB to resolve 1.45 TB database degradation and proxy compatibility.
+- **Disaster Recovery & Data Reliability:** Implemented Bareos + PostgreSQL continuous WAL archiving and Point-in-Time Recovery (PITR) workflows, plus Kubernetes Velero backups to Ceph S3.
+- **SRE Automation & AIOps Tooling:** Built Python MCP servers and automated alert-triage workflows integrating Zabbix, NetBox IPAM, VictoriaMetrics, and VictoriaLogs APIs, alongside Go operational CLIs.
